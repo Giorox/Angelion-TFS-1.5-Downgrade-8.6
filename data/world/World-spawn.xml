@@ -1348,8 +1348,8 @@
 	<spawn centerx="32943" centery="31484" centerz="2" radius="2">
 		<monster name="Haunted Treeling" x="1" y="-1" z="2" spawntime="180" />
 	</spawn>
-	<spawn centerx="32796" centery="31557" centerz="2" radius="1">
-		<npc name="An Old Dragonlord" x="0" y="0" z="2" spawntime="60" />
+	<spawn centerx="32796" centery="31558" centerz="2" radius="1">
+		<npc name="An Old Dragonlord" x="0" y="-1" z="2" spawntime="60" />
 	</spawn>
 	<spawn centerx="32798" centery="31587" centerz="2" radius="3">
 		<monster name="Mummy" x="3" y="0" z="2" spawntime="90" />
